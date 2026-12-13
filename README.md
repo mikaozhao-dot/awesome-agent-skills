@@ -1611,7 +1611,6 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[akseolabs-seo/seo-coach](https://github.com/akseolabs-seo/seo-coach)** - Beginner SEO coaching on your own site, step by step
 - **[Melvynx/video-agent-skills](https://github.com/Melvynx/video-agent-skills)** - Script, edit and publish short-form and YouTube videos
 - **[ScrapeAtlas/social-media-agent-skills](https://github.com/ScrapeAtlas/social-media-agent-skills)** - Social media research skills: outlier posts, comment mining, ads, influencers
-- **[A7s-AI/a7s-analytics](https://github.com/A7s-AI/a7s/tree/main/skills/a7s-analytics)** - Inventory web analytics and plan verified two-stage migrations
 
 </details>
 
@@ -1700,8 +1699,6 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[eph5xx/tweakidea](https://github.com/eph5xx/tweakidea)** - Evaluate startup ideas across 14 dimensions with cited research
 - **[taskade/mcp](https://github.com/taskade/mcp)** - Run Taskade projects, agents and automations from your agent
 - **[humanpen/humanpen-skill](https://github.com/humanpen/humanpen-skill)** - Rewrite DOCX/PPTX in place, incl. Arabic
-- **[emrekgn/tailored-resume](https://github.com/emrekgn/tailored-resume-skill)** - Tailor resumes to job listings while preserving verified experience
-- **[jordan-gibbs/prosode](https://github.com/jordan-gibbs/prosode/blob/main/skills/prosode/SKILL.md)** - Train local writing-style adapters and draft text through MCP
 
 </details>
 
@@ -1901,10 +1898,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[lusor-ai/skills](https://github.com/lusor-ai/lusor/tree/main/skills)** - Phone app skills for agents on real iPhone and Android
 - **[mintdotgg/mint-threejs-skills](https://github.com/mintdotgg/mint-threejs-skills)** - Build Three.js apps and games with Mint MCP 3D assets
 - **[sendbird/sendbird-client-plugin](https://github.com/sendbird/sendbird-client-plugin)** - Sendbird Chat, UIKit and Calls for iOS, Android and React
-- **[caru-ini/stack-diagram](https://github.com/caru-ini/stack-diagram)** - Architecture diagrams of your stack with official logos
-- **[LeoStehlik/no-slop-ui](https://github.com/LeoStehlik/no-slop-ui)** - Reviews AI-generated interfaces for layout problems and missing states
-- **[signerlabs/shipswift-skills](https://github.com/signerlabs/shipswift-skills)** - SwiftUI components, animations, Metal shaders, charts and iOS backends
-- **[mikaozhao-dot/hardfence](https://github.com/mikaozhao-dot/hardfence)** - Add local guardrails for agent tools and file changes
+- **[mikaozhao-dot/hardfence](https://github.com/mikaozhao-dot/hardfence)** - Zero-dependency Python 3.11+ deterministic guardrails for AI coding agents: MCP schema folding, >32KB AST read slicing, Unicode stego/secret egress firewall, SQLite WAL CAS edit locks, and 1.2ms anti-slop Stop hook
 
 </details>
 
@@ -1952,7 +1946,6 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[Protocol-zero-0/compound-memory](https://github.com/Protocol-zero-0/compound-memory/tree/main/skills/compound-memory)** - Cross-session, cross-machine long-term memory for Claude Code and Codex
 - **[cocoindex-io/ccc](https://github.com/cocoindex-io/cocoindex-code/tree/main/skills/ccc)** - AST-based semantic code search and incremental indexing for coding agents
 - **[Memories-ai-labs/Luci-skills](https://github.com/Memories-ai-labs/Luci-skills)** - Search local screen history and meeting notes with LUCI
-- **[muqsitnawaz/mq](https://github.com/muqsitnawaz/mq/tree/main/skills/mq)** - Query document structure, then read only the sections you need
 
 </details>
 
@@ -2048,9 +2041,6 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[nospicyplease/amazon-ppc-advanced-skills](https://github.com/nospicyplease/amazon-ppc-advanced-skills)** - Amazon Ads PPC diagnosis, growth planning and search-term harvesting
 - **[Hithink-Tech-Org/ThsFund-Skill](https://github.com/Hithink-Tech-Org/ThsFund-Skill)** - Query portfolios and trade Chinese mutual funds through iFund
 - **[watchingyourback1/ai-video-pricing](https://github.com/watchingyourback1/ai-video-pricing-index/tree/main/skills/ai-video-pricing)** - Live AI video pricing, retry clip costs, and MCP
-- **[komako-workshop/digital-oracle](https://github.com/komako-workshop/digital-oracle)** - Compares Polymarket and Kalshi odds with macroeconomic indicators
-- **[initMAX/zabbix-ai-skills](https://github.com/initMAX/zabbix-ai-skills)** - 46 skills for operating Zabbix through the Zabbix MCP Server
-- **[midasmatterhorn/artcraft-skills](https://github.com/midasmatterhorn/artcraft-skills)** - 20 agent skills for the ArtCraft creative apps
 
 </details>
 
